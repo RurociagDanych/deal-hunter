@@ -1,0 +1,21 @@
+{
+  "name": "deal-hunter",
+  "displayName": "Deal Hunter",
+  "version": "0.1.0",
+  "description": "Generic marketplace deal finder with clarifying intake, SQLite price tracking, deterministic scoring, and native multimodal photo inspection.",
+  "author": {
+    "name": "RurociagDanych"
+  },
+  "homepage": "https://github.com/RurociagDanych/deal-hunter",
+  "repository": "https://github.com/RurociagDanych/deal-hunter",
+  "license": "MIT",
+  "keywords": [
+    "agent-skill",
+    "marketplace",
+    "deal-finder",
+    "secondhand",
+    "vision",
+    "olx",
+    "allegro-lokalnie"
+  ]
+}

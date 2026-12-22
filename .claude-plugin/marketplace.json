@@ -1,0 +1,20 @@
+{
+  "name": "deal-hunter",
+  "owner": {
+    "name": "RurociagDanych"
+  },
+  "metadata": {
+    "description": "Generic marketplace deal finder with clarifying intake, SQLite price tracking, deterministic scoring, and native multimodal photo inspection."
+  },
+  "plugins": [
+    {
+      "name": "deal-hunter",
+      "source": "./",
+      "description": "Generic marketplace deal finder with clarifying intake, SQLite price tracking, deterministic scoring, and native multimodal photo inspection.",
+      "version": "0.1.0",
+      "author": {
+        "name": "RurociagDanych"
+      }
+    }
+  ]
+}
