@@ -1,0 +1,4 @@
+interface:
+  display_name: "Deal Hunter"
+  short_description: "Clarify requirements, search marketplaces, track prices, and visually inspect photos for any product"
+  default_prompt: "Use $deal-hunter to find and visually verify the best secondhand or marketplace deals for my product."

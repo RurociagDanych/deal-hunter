@@ -1,0 +1,35 @@
+[project]
+name = "deal-hunter"
+version = "0.1.0"
+description = "Generic agent skill for marketplace product discovery, deterministic scoring, price tracking, and native visual photo inspection."
+requires-python = ">=3.12"
+dependencies = [
+    "beautifulsoup4>=4.13.0",
+    "httpx>=0.28.0",
+    "lxml>=5.3.0",
+    "pydantic>=2.10.0",
+    "pyyaml>=6.0.2",
+    "rich>=13.9.0",
+    "typer>=0.15.0",
+]
+
+[dependency-groups]
+dev = [
+    "pytest>=8.3.0",
+    "ruff>=0.11.0",
+]
+
+[tool.ruff]
+line-length = 100
+target-version = "py312"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B", "SIM"]
+ignore = ["E501"]
+
+[tool.ruff.lint.isort]
+known-first-party = ["dh", "deal_hunter", "validate_skill"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["skills/deal-hunter/scripts", "scripts"]
